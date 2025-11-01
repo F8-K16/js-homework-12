@@ -124,7 +124,6 @@ ul li:hover {
   background: #fff;
   padding: 25px;
   border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -161,11 +160,10 @@ ul li:hover {
 }
 
 ul li.selected {
-  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  background: #60a5fa;
   color: #fff;
-  border-color: #3b82f6;
+  border-color: #60a5fa;
   transform: scale(1.03);
-  box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
 }
 
 ul li.selected .up,
